@@ -4,3 +4,6 @@ class InventoryTracker:
     
     def add_item(self, item, quantity):
         self.inventory[item] = quantity
+    
+    def checkStockLevel(self, item):
+        return self.inventory.get(item, 0)
